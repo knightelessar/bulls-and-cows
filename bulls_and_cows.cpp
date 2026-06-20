@@ -129,6 +129,7 @@ void check_input(vector<char>& digits, vector<char>& chars, short int& bulls, sh
             } else {
                 cows++;
             }
+            digit_map.erase(it);
         }
     }
 }
