@@ -125,6 +125,7 @@ void check_input(vector<char>& digits, vector<char>& chars, short int& bulls, sh
         auto it = digit_map.find(chars[i]);
         if (it != digit_map.end()) {
             if (it->second == i) {
+                // iterator->first key, iterator->second value
                 bulls++;
             } else {
                 cows++;
